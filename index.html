@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= , initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <style>
+        .container{
+            border: 1px solid rgb(245, 241, 241);
+            height: 800px;
+            /* width: 1200px; */
+            background-color: rgb(255, 254, 254);
+            box-shadow: 0 0 15px rgb(175, 174, 174);
+        }
+        .header{
+            display: flex;
+        }
+        .logo img{
+            width:95px;
+            height: 73px;
+        }
+        .header p a{
+            margin-top: 50px;
+            margin-left: 230px;
+            margin-bottom: 40px;
+            cursor: pointer;
+            color: rgb(241, 243, 247);
+            text-decoration: none;
+            background-color: rgb(10, 136, 240);
+            padding: 10px;
+        }
+        .header p a:hover{
+            color: rgb(23, 23, 184);
+        }
+        .text p{
+           margin-left: 40px;
+           margin-top: 27px;
+           color: rgba(173, 173, 173, 0.993);
+        }
+        .dropdown .btn{
+            margin-left: 20px;
+        }
+        .nav{
+            background-color: rgb(42, 125, 250);
+            padding: 5px;
+        }
+        .nav ul{
+            list-style: none;
+            display: flex;
+            justify-content: end;
+        }
+        .nav ul li {
+            margin-left: 20px;
+            margin-top: 10px;
+            color: rgb(29, 11, 11);
+        }
+        .nav ul li a{
+            text-decoration: none;
+            color: rgb(27, 25, 25);
+        }
+        .con{
+            background-image: url(img/image.png);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 400px;
+            margin-top: 8px;
+         }
+         .body{
+            display: flex;
+            background-color:rgb(0, 0, 0,0.1);
+            height: 400px;
+         }
+         .juice h1{
+            margin-left:400px;
+            color: rgb(46, 72, 221);
+            font-size: 45px;
+            font-weight: bold;
+            margin-top: 110px;
+         }
+         .juice button{
+           padding: 10px;
+           width: 260px;
+           color: rgb(255, 253, 253);
+           cursor: pointer;
+           background-color: rgba(32, 76, 219, 0.849);
+           border: none;
+           border-radius: 17px;
+           font-size: 20px;
+           margin-top: 20px;
+           margin-left: 450px;
+         }
+         .juice button a{
+            text-decoration: none;
+            color:white;
+         }
+         .grid{
+            margin-top: 20px;
+         }
+         .box{
+            border: 1px solid #292626;
+            background: #f9f9f9;
+         }
+          .box1{
+            border: 1px solid #292626;
+            background: #f9f9f9;
+         }
+         .box h2{
+            font-size: 25px;
+            background-color: rgb(182, 168, 168);
+            color: rgb(4, 49, 4);
+            margin-top: 2px;
+            border: 1px solid rgb(231, 222, 222);
+         }
+         .box p{
+            padding: 20px;
+            text-align: center;
+         }
+          .box1 h2{
+            font-size: 25px;
+           background-color: rgb(182, 168, 168);
+            color: rgb(226, 21, 21);
+            margin-top: 2px;
+            border: 1px solid rgb(231, 222, 222);
+         }
+         .box1 p{
+            padding: 20px;
+            text-align: center;
+         }
+         .copy{
+            display: flex;
+         }
+         .copy h4{
+            font-size: 14px;
+            color: white;
+            background-color: black;
+            padding: 13px;
+            margin-top: 10px;
+            width: 725px;
+         }
+         @media (max-width:600px){
+
+    .container{
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 0;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .header{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .logo img{
+        width: 70px;
+        height: auto;
+        margin: 10px 0;
+    }
+
+    .header p a{
+        margin: 10px 0;
+        padding: 8px;
+        width: 80%;
+        text-align: center;
+        margin-left: 0;
+        display: block;
+    }
+
+    .text p{
+        margin-left: 10px;
+        margin-top: 10px;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .dropdown .btn{
+        margin-left: 0;
+        margin-top: 10px;
+        width: 80%;
+        display: block;
+    }
+
+    .nav ul{
+        flex-direction: column;
+        align-items: center;
+        margin: 0;
+        padding: 0;
+    }
+
+    .nav ul li{
+        margin: 5px 0;
+        text-align: center;
+    }
+
+    .nav ul li a{
+        font-size: 14px;
+    }
+
+    .con{
+        height: 250px;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .body{
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+    }
+
+    .juice h1{
+        margin-left: 0;
+        text-align: center;
+        margin-top: 20px;
+        font-size: 28px;
+    }
+
+    .juice button{
+        margin-left: 0;
+        width: 80%;
+        display: block;
+        margin-top: 15px;
+        margin-right: auto;
+        margin-left: auto;
+        text-align: center;
+        font-size: 18px;
+        padding: 10px;
+    }
+
+    .grid{
+        margin-top: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .box, .box1{
+        width: 90%;
+        margin: 10px 0;
+    }
+
+    .box h2, .box1 h2{
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .box p, .box1 p{
+        font-size: 14px;
+        padding: 15px;
+        text-align: center;
+    }
+
+    .copy{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .copy h4{
+        width: 95%;
+        font-size: 12px;
+        text-align: center;
+        margin-top: 5px;
+        padding: 10px;
+    }
+
+    .item img, .box img{
+        width: 100%;
+        max-width: 200px;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+}
+    </style>
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="container">
+            <div class="header">
+                <div class="logo">
+                    <img src="img/SBI_app_website_1200x768.webp"alt="">
+                </div>
+                    <p class="mt-4"><a href="index4.html">SBI Home Loan</a></p>
+                <div class="text d-flex ">
+                    <p>| About Online SBI</p>
+                    <p>| Forms</p>
+                    <p>| Net Banking Branches</p>
+                </div>
+                <div class="btn mt-1">
+                    <div class="dropdown"> 
+                        <button type="button" class="btn btn-primary dropdown-toggle btn-sm mt-2 p-2" data-bs-toggle="dropdown">
+                            Language
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="">Tamil</a></li>
+                            <li><a class="dropdown-item" href="">English</a></li>
+                            <li><a class="dropdown-item" href="">Hindi</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="nav">
+                <ul>
+                    <li>Home</li>
+                    <li><a href="index3.html">Product and services</a></li>
+                    <li>How Do i(Help)</li>
+                    <li><a href="index5.html">Register</a></li>
+                    <li><a href="index6.html">Contact us</a></li>
+                </ul>
+            </div>
+            <div class="con">
+                <div class="body">
+                    <div class="juice">  
+                        <h1>Personal Banking</h1>
+                        <button><a href="index2.html">CONTINUE TO LOGIN⟶</a></button>
+                    </div>
+                </div>
+            </div>
+            <div class="grid">
+                <div class="row">
+                    <div class="col md-3">
+                        <div class="box">
+                            <h2>😊 ALWAYS</h2>
+                            <p>Keep Your Computer free of malware</p>
+                        </div>
+                    </div>
+                     <div class="col md-3">
+                        <div class="box">
+                            <h2>😊 ALWAYS</h2>
+                            <p>Change Your Password Periodically</p>
+                        </div>
+                    </div>
+                     <div class="col md-3">
+                        <div class="box1">
+                            <h2>😡 ALWAYS</h2>
+                            <p>Avoid sharing confidential information</p>
+                        </div>
+                    </div>
+                     <div class="col md-3">
+                        <div class="box1">
+                            <h2>😡 ALWAYS</h2>
+                            <p>Reveal your password or card details to anyone</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="copy">
+                <h4>@State Bank Of India (APM Id:Serv_Tran_552)</h4>
+                <div class="up>">
+                    <h4>Site best viwed  aty 1024 x 768 resolution in microsoft  Edge 79 +, Mozilla 96 +, Google Chrome 97 +</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+     <style>
+        .container{
+            background-color: white;
+        }
+       .container h1{
+        margin-bottom: 30px;
+        margin-top: 30px;
+        font-weight: normal;
+       }
+        .flexbox{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            padding: 20px;
+            flex-direction: row;
+        }
+        .box1{
+            border: 1px solid rgb(252, 252, 253);
+            border-radius: 10px;
+            padding: 10px;
+            transition: transform 0.5s;
+            background-color: rgb(240, 239, 239);
+        }
+        .box1 img{
+            width: 230px;
+            height: 250px;
+        }
+        .box1:hover{
+            transform:translatey(-3px);
+            box-shadow: 0 0 10px grey;
+
+        }
+        .box1 p{
+            color: rgb(138, 135, 135);
+            text-align: center;
+            display: flex;
+            justify-content: center;
+        }
+        .box1 img{
+            object-fit: contain;
+            padding: 10px;
+        }
+        .box1 h3{
+            color: rgb(12, 6, 6);
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            padding: 8px;
+            font-size: 17px; 
+        }
+        .btn a{
+            font-weight: bold;
+            padding-bottom: 3px;
+            text-decoration: none;
+        }
+        ul{
+            text-align: start;
+        } 
+        @media (max-width:600px){
+
+    .container{
+        width: 100%;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .container h1{
+        font-size: 24px;
+        text-align: center;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    .flexbox{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        padding: 10px;
+    }
+
+    .box1{
+        width: 90%;
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 10px;
+        box-sizing: border-box;
+    }
+
+    .box1 img{
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        padding: 5px;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .box1 p{
+        font-size: 14px;
+        text-align: center;
+        display: block;
+        justify-content: center;
+    }
+
+    .box1 h3{
+        font-size: 16px;
+        text-align: center;
+        padding: 5px;
+    }
+
+    .btn a{
+        display: block;
+        text-align: center;
+        padding: 5px 0;
+    }
+
+    ul{
+        text-align: center;
+        padding-left: 0;
+    }
+
+}
+     </style>
+</head>
+<body>
+    <div class="container text-dark text-center">
+        <h1>Products & Services</h1>
+         <div class="flexbox">
+            <div class="box1">
+                <img src="img/Screenshot_7-12-2025_133915_yuvaraja958505.github.io.jpeg"alt="">
+                <h3>PAYMENTS/TRANSFER</h3>
+                <ul>
+                    <li>Funds Transfer</li>
+                    <li>Intra-Bank Transfer</li>
+                    <li>RTGS/NEFT</li>
+                    <li>IMPS Payments</li>
+                </ul>
+                 
+                     <div class="btn text-primary btn-md">
+                      <a href="">Learn more⇾</a>
+                </div>
+            </div>
+            <div class="box1">
+                <img src="img/E-DEPOSITS (1).jpg"alt="">
+                <h3>E-DEPOSITS</h3>
+                <ul>
+                    <Li>E-TDR/e-STDR</Li>
+                    <li>Income Tax Savings Scheme</li>
+                    <li>Annuity Deposit Scheme</li>
+                    <li>Recurring Deposits</li>
+                </ul>
+                     <div class="btn text-primary btn-md">
+                      <a href="">Learn more⇾</a>
+                </div>
+            </div>
+            <div class="box1">
+                <img src="img/smart1.png"alt="">
+                <h3>SMART CARDS</h3>
+                <ul>
+                <li>Gift Card</li>
+                   <li>Smart Pay-out Card</li>
+                   <li>Achiever Card</li>
+                   <li>Travel Cards</li>
+                </ul>
+                    <div class="btn text-primary btn-md">
+                      <a href="">Learn more⇾</a>
+                </div>
+            </div>
+            <div class="box1">
+                <img src="img/OTHERS.jpg"alt="">
+                <h3>OTHERS</h3>
+                <ul>
+                <li>State Bank Collect</li>
+                <li>Bill Payments</li>
+                <li>NPS Contribution</li>
+                <li>Apply SBI Credit Card</li>
+                </ul>
+                <div class="btn text-primary btn-md">
+                      <a href="">Learn more⇾</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <style>
+        .container{
+            border: 1px solid rgb(245, 241, 241);
+            height: 800px;
+            background-color: rgb(255, 254, 254);
+            box-shadow: 0 0 15px rgb(175, 174, 174);
+        }
+        .header{
+            display: flex;
+        }
+        .logo img{
+            width:95px;
+            height: 90px;
+        }
+        .header p{
+            margin-top: 29px;
+            margin-left: 230px;
+            margin-bottom: 25px;
+            cursor: pointer;
+        }
+        .header p :hover{
+            color: rgb(91, 91, 116);
+        }
+        .text p{
+           margin-left: 40px;
+           margin-top: 35px;
+           color: rgba(173, 173, 173, 0.993);
+        }
+        .dropdown .btn{
+            margin-left: 20px;
+        }
+        .nav{
+            background-color: rgb(42, 125, 250);
+            padding: 5px;
+        }
+        .nav ul{
+            list-style: none;
+            display: flex;
+            justify-content: end;
+        }
+        .nav ul li{
+            margin-left: 20px;
+            margin-top: 10px;
+            color: white;
+        }
+          .nav ul li a{
+            text-decoration: none;
+            color: rgb(255, 254, 254);
+          }
+        .tap{
+            border: 1px solid rgb(163, 161, 161);
+            margin: 10px;
+            box-shadow: 0 0 10px rgb(114, 110, 110);
+        }
+        .tap h2{
+            display: flex;
+            justify-content: center;
+            padding: 10px;
+        }
+          table{
+            width: 1050px;
+            margin-top: 10px;
+            margin: 20px;
+         }
+         table,th{
+             border: 1px solid rgb(202, 200, 200); 
+            border-collapse: collapse;
+            padding: 20px;
+            color: rgb(39, 133, 240);
+            /* box-shadow: 0 0 10px rgb(177, 176, 175); */
+         }
+          table,td{
+            border: 1px solid rgb(206, 203, 203);
+            border-collapse: collapse;
+            /* box-shadow: 0 0 10px rgb(187, 186, 184); */
+            color: black;
+        }
+        .th,td{
+            padding: 10px;
+            text-align: center;
+        }
+        table,tr{
+            background-color: rgb(243, 233, 233);
+        }
+        @media (max-width:600px){
+
+    .container{
+        width: 100%;
+        height: auto;
+        padding: 10px;
+        box-sizing: border-box;
+        margin: 0;
+    }
+
+    .header{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .logo img{
+        width: 70px;
+        height: auto;
+        margin: 10px 0;
+    }
+
+    .header p{
+        margin: 10px 0;
+        text-align: center;
+        margin-left: 0;
+        margin-bottom: 10px;
+    }
+
+    .text p{
+        margin-left: 10px;
+        margin-top: 10px;
+        text-align: center;
+        font-size: 14px;
+    }
+
+    .dropdown .btn{
+        margin-left: 0;
+        margin-top: 10px;
+        width: 80%;
+    }
+
+    .nav ul{
+        flex-direction: column;
+        align-items: center;
+        margin: 0;
+        padding: 0;
+    }
+
+    .nav ul li{
+        margin: 5px 0;
+        text-align: center;
+    }
+
+    .nav ul li a{
+        font-size: 14px;
+    }
+
+    .tap{
+        width: 95%;
+        margin: 10px auto;
+        padding: 5px;
+    }
+
+    .tap h2{
+        font-size: 18px;
+        padding: 8px;
+        text-align: center;
+    }
+
+    table{
+        width: 100%;
+        margin: 10px 0;
+        font-size: 12px;
+        display: block;
+        overflow-x: auto;
+    }
+
+    table, th, td{
+        border: 1px solid rgb(202, 200, 200);
+        padding: 8px;
+        box-sizing: border-box;
+    }
+
+    th, td{
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    table tr{
+        background-color: rgb(243, 233, 233);
+    }
+
+}
+     </style>
+</head>
+<body>
+     <div class="container-fluid">
+        <div class="container">
+            <div class="header">
+                <div class="logo">
+                    <img src="img/SBI_app_website_1200x768.webp"alt="">
+                </div>
+                    <p class="text-white bg-primary p-1 d-flex justifycontent-center align-item-center p-t-30px">SBI Home Loan</p>
+                <div class="text d-flex">
+                    <p>| About Online SBI</p>
+                    <p>| Forms</p>
+                    <p>| Net Banking Branches</p>
+                </div>
+                <div class="btn">
+                    <div class="dropdown"> 
+                        <button type="button" class="btn btn-primary dropdown-toggle btn-sm mt-4" data-bs-toggle="dropdown">
+                            Language
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="">Tamil</a></li>
+                            <li><a class="dropdown-item" href="">English</a></li>
+                            <li><a class="dropdown-item" href="">Hindi</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="nav">
+                <ul>
+                    <li>Home</li>
+                    <li><a href="index3.html">Product and services</a></li>
+                    <li>How Do i(Help)</li>
+                    <li><a href="index5.html">Register</li></a>
+                    <li><a href="index6.html">Contact us</a></li>
+                </ul>
+            </div>
+            <div class="tap">
+                <h2>Loan Repayment Schedule</h2>
+                 <table>
+                <tr>
+                    <th>Month</th>
+                    <th>Beginning Loan Balance</th>
+                    <th>EMI</th>
+                    <th>Principal</th>
+                    <th>Monthly Interest</th>
+                    <th>Outstanding Balance</th>
+                </tr>
+                <tr1>
+                    <td>1</td>
+                    <td>₹7,500,000</td>
+                    <td>₹56,789</td>
+                    <td>₹27,897</td>
+                    <td>₹34,567</td>
+                    <td>₹98,763</td>
+                </tr1>
+                 <tr>
+                    <td>2</td>
+                    <td>₹4,300,000</td>
+                    <td>₹78,789</td>
+                    <td>₹27,789</td>
+                    <td>₹34,098</td>
+                    <td>₹14,763</td>
+                </tr>
+                 <tr1>
+                    <td>3</td>
+                    <td>₹654,789,000</td>
+                    <td>₹76,547</td>
+                    <td>₹67,543</td>
+                    <td>₹65,432</td>
+                    <td>₹90,765</td>
+                </tr1>
+                 <tr>
+                    <td>4</td>
+                    <td>₹487,908,000</td>
+                    <td>₹87,657</td>
+                    <td>₹87,098</td>
+                    <td>₹87,657</td>
+                    <td>₹98,807</td>
+                </tr>
+                 <tr1>
+                    <td>5</td>
+                    <td>₹678,890,600</td>
+                    <td>₹65,987</td>
+                    <td>₹78,908</td>
+                    <td>₹56,342</td>
+                    <td>₹87,543</td>
+                </tr1>
+                 <tr>
+                    <td>6</td>
+                    <td>₹567,896,000</td>
+                    <td>₹43,897</td>
+                    <td>₹98,000</td>
+                    <td>₹34,678</td>
+                    <td>₹23,780</td>
+                </tr>
+                 <tr>
+                    <td>7</td>
+                    <td>₹45,897,000</td>
+                    <td>₹23,768</td>
+                    <td>₹87,000</td>
+                    <td>₹65,789</td>
+                    <td>₹54,980</td>
+                </tr>
+                 <tr>
+                    <td>8</td>
+                    <td>₹45,987,000</td>
+                    <td>₹67,890</td>
+                    <td>₹34,789</td>
+                    <td>₹98,000</td>
+                    <td>₹54,789</td>
+                </tr>
+                 <tr>
+                    <td>9</td>
+                    <td>₹87,678,000</td>
+                    <td>₹34,785</td>
+                    <td>₹89,560</td>
+                    <td>₹23,678</td>
+                    <td>₹96,560</td>
+                </tr>
+                 <tr>
+                    <td>10</td>
+                    <td>₹234,789,000</td>
+                    <td>₹56,890</td>
+                    <td>₹43,670</td>
+                    <td>₹56,987</td>
+                    <td>₹45,890</td>
+                </tr>
+            </table>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
